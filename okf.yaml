@@ -1,0 +1,39 @@
+type: okf-bundle
+okf_version: "0.1"
+id: kimi-k3-agent-ops
+title: "Kimi K3 Agent Operations — Deploying and Running Kimi K3 as a Coding Agent"
+description: "A condensed, agent-consumable reference for deploying and operating Kimi K3 as a coding agent backend. Covers architecture, inference engine setup, thinking mode configuration, benchmark profile, tool-call patterns, and comparison with other frontier coding models. Sourced from the official Kimi K3 model card and Moonshot AI documentation."
+author: "McClawdDigital"
+url: "https://github.com/McClawdDigital/kimi-k3-agent-ops"
+license: "MIT"
+version: "1.0.0"
+sections:
+  - id: architecture
+    title: "Architecture & Model Summary"
+    path: "sections/01-architecture.md"
+    description: "KDA, AttnRes, Stable LatentMoE (896 experts, 16 activated), 2.8T params, 104B active, 1M context"
+  - id: benchmarks
+    title: "Benchmark Profile"
+    path: "sections/02-benchmarks.md"
+    description: "Reasoning, coding, agentic, and vision benchmarks vs Claude Fable 5, GPT-5.6 Sol, Claude Opus 4.8, GPT-5.5, GLM-5.2"
+  - id: deployment
+    title: "Deployment & Inference"
+    path: "sections/03-deployment.md"
+    description: "vLLM, SGLang, TokenSpeed engines. MXFP4 quantization. Hardware requirements. API access via platform.kimi.ai"
+  - id: thinking-mode
+    title: "Thinking Mode & Tool Calls"
+    path: "sections/04-thinking-mode.md"
+    description: "Reasoning effort levels, preserved thinking history pattern, multi-turn tool-call conventions, code examples"
+  - id: agent-framework
+    title: "Agent Framework — Kimi Code CLI"
+    path: "sections/05-agent-framework.md"
+    description: "Kimi Code CLI setup, /model command, coding agent patterns, OpenAI/Anthropic-compatible API"
+  - id: model-selection
+    title: "When to Use Kimi K3"
+    path: "sections/06-model-selection.md"
+    description: "Strengths (MCPMark 94.5, Terminal-Bench 88.3), weaknesses (CritPt 23.4, PostTrainBench 36.6), routing decision tree"
+  - id: resources
+    title: "Resources & References"
+    path: "sections/07-resources.md"
+    description: "Official links, tech blog, full report, community, license details"
+tags: [kimi-k3, moonshot, coding-agent, llm-deployment, inference, model-routing, agent-ops]
